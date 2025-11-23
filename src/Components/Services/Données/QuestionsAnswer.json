@@ -1,0 +1,146 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "Quel est le nom de la capitale de Demacia dans League of Legends ?",
+            "choices": [
+                "Piltover",
+                "Zaun",
+                "Demacia",
+                "Noxus"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "Qui est le maître des ombres dans League of Legends ?",
+            "choices": [
+                "Zed",
+                "Yasuo",
+                "Katarina",
+                "Shen"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Quel champion utilise un arc pour combattre ?",
+            "choices": [
+                "Ashe",
+                "Garen",
+                "Darius",
+                "Teemo"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Quel est le rôle principal de Sona dans League of Legends ?",
+            "choices": [
+                "Tank",
+                "Assassin",
+                "Support",
+                "ADC"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "De quelle région est originaire le champion Jinx ?",
+            "choices": [
+                "Ionia",
+                "Zaun",
+                "Freljord",
+                "Shurima"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Quel champion possède une mécanique de boule d'énergie appelée Orbe de Feu ?",
+            "choices": [
+                "Annie",
+                "Lux",
+                "Brand",
+                "Veigar"
+            ]
+        },
+        {
+            "id": 7,
+            "question": "Quel champion est connu pour sa capacité à se rendre invisible grâce à un camouflage ?",
+            "choices": [
+                "Evelynn",
+                "Teemo",
+                "Wukong",
+                "Rengar"
+            ]
+        },
+        {
+            "id": 8,
+            "question": "Quel champion peut invoquer un grand loup nommée Warwick ?",
+            "choices": [
+                "Warwick",
+                "Rengar",
+                "Volibear",
+                "Nasus"
+            ]
+        },
+        {
+            "id": 9,
+            "question": "Quelle ability ultime est associée à Malphite ?",
+            "choices": [
+                "Force Imparable",
+                "Flash",
+                "Tempête de Lames",
+                "Espèce Mystique"
+            ]
+        },
+        {
+            "id": 10,
+            "question": "Quel champion est un yordle connu pour ses nombreuses inventions ?",
+            "choices": [
+                "Heimerdinger",
+                "Teemo",
+                "Lulu",
+                "Corki"
+            ]
+        }
+    ],
+    "answers": [
+        {
+            "id": 1,
+            "answer": "Demacia"
+        },
+        {
+            "id": 2,
+            "answer": "Zed"
+        },
+        {
+            "id": 3,
+            "answer": "Ashe"
+        },
+        {
+            "id": 4,
+            "answer": "Support"
+        },
+        {
+            "id": 5,
+            "answer": "Zaun"
+        },
+        {
+            "id": 6,
+            "answer": "Brand"
+        },
+        {
+            "id": 7,
+            "answer": "Teemo"
+        },
+        {
+            "id": 8,
+            "answer": "Warwick"
+        },
+        {
+            "id": 9,
+            "answer": "Force Imparable"
+        },
+        {
+            "id": 10,
+            "answer": "Heimerdinger"
+        }
+    ]
+}

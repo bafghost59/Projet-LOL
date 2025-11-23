@@ -1,0 +1,33 @@
+body{
+  background: rgba(0, 0, 0, 0.922);
+font-family: "Julius Sans One", sans-serif;
+  color: white;
+  letter-spacing: 3px;
+  
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.571);
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  width: auto;
+
+}
+
+.card {
+  background: rgb(255, 255, 255)
+  font-family: "Uncial Antiqua";
+  
+}
+
+
+.title {
+
+  font-family: "Cinzel Decorative", serif;
+
+}
+
+.Questions {
+  color: white;
+}
+
